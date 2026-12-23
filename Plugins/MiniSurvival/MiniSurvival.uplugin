@@ -1,0 +1,20 @@
+{
+  "FileVersion": 3,
+  "Version": 2,
+  "VersionName": "0.2.0",
+  "FriendlyName": "Mini Survival",
+  "Description": "Original single-player MOBA-style survival gameplay prototype.",
+  "Category": "Gameplay",
+  "CreatedBy": "MiniMOBA Project",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "MiniSurvival",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
