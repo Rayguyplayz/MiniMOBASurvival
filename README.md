@@ -16,7 +16,7 @@ gain experience, level up, and improve their combat statistics
 while surviving increasingly challenging encounters.
 
 The project focuses on gameplay programming, combat system
-design, modular architecture, and game balancing.
+calculations.
 
 ## Gameplay Features
 
@@ -58,8 +58,6 @@ and level design.
 - Basic attack timing and attack resets
 - Enemy spawning and wave management
 - Experience and level progression
-- AI navigation
-- Gameplay interface
 
 ### Modular Architecture
 
